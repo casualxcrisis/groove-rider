@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccgxfhxa7chin"
-path="res://.godot/imported/Dirt_05_ambientocclusion.png-ddbdb844e6e7bd96ec9878ceb7c96d61.ctex"
+uid="uid://cndph4vaj51cs"
+path="res://.godot/imported/Grass_02_ambientocclusion.png-420a00dc900011370156f1bd29ddf8d1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/Dirt_05/Dirt_05_ambientocclusion.png"
-dest_files=["res://.godot/imported/Dirt_05_ambientocclusion.png-ddbdb844e6e7bd96ec9878ceb7c96d61.ctex"]
+source_file="res://assets/textures/Grass_02/Grass_02_ambientocclusion.png"
+dest_files=["res://.godot/imported/Grass_02_ambientocclusion.png-420a00dc900011370156f1bd29ddf8d1.ctex"]
 
 [params]
 

@@ -1,9 +1,54 @@
 [gd_scene format=3 uid="uid://dwujt2k6s6o3"]
 
 [ext_resource type="Image" uid="uid://c7dtwchf05br0" path="res://scenes/environment/side_terrains/EnvTerrain/Heightmap_0_0.res" id="1_0u3o1"]
+[ext_resource type="Texture2D" uid="uid://8evy7ln83atp" path="res://assets/textures/Rock_07/Rock_07_basecolor.png" id="1_5ur88"]
+[ext_resource type="Texture2D" uid="uid://526oj0mlo4n0" path="res://assets/textures/Rock_07/Rock_07_height.png" id="2_r0eok"]
+[ext_resource type="Texture2D" uid="uid://btucyb61o85gm" path="res://assets/textures/Rock_07/Rock_07_normal.png" id="3_w6tcg"]
+[ext_resource type="Texture2D" uid="uid://b8bnik6hn7hl4" path="res://assets/textures/Rock_07/Rock_07_roughness.png" id="4_oot3s"]
+[ext_resource type="Texture2D" uid="uid://bso4cdlva2487" path="res://assets/textures/Dirt_07/Dirt_07_basecolor.png" id="5_h8s57"]
+[ext_resource type="Image" uid="uid://j0bfl8igas07" path="res://scenes/environment/side_terrains/EnvTerrain/Splatmap_0_0_0.res" id="6_h8s57"]
+[ext_resource type="Texture2D" uid="uid://dq4vfypfycqc0" path="res://assets/textures/Dirt_07/Dirt_07_height.png" id="6_pf5fy"]
+[ext_resource type="Texture2D" uid="uid://bn5sl6hu2fqv6" path="res://assets/textures/Dirt_07/Dirt_07_normal.png" id="7_6a3id"]
+[ext_resource type="Texture2D" uid="uid://bcwgy4khksyu1" path="res://assets/textures/Dirt_07/Dirt_07_roughness.png" id="8_bj8ky"]
+[ext_resource type="Texture2D" uid="uid://dxr4oytgm3agn" path="res://assets/textures/Grass_02/Grass_02_basecolor.png" id="9_4s6tp"]
+[ext_resource type="Texture2D" uid="uid://w6p1atftgeev" path="res://assets/textures/Grass_02/Grass_02_height.png" id="10_vtrdk"]
+[ext_resource type="Texture2D" uid="uid://dnlahohoiir0r" path="res://assets/textures/Grass_02/Grass_02_normal.png" id="11_oqdvu"]
+[ext_resource type="Texture2D" uid="uid://8viifpg2v4l2" path="res://assets/textures/Grass_02/Grass_02_roughness.png" id="12_hl6y2"]
+[ext_resource type="Texture2D" uid="uid://7esmutujs3ec" path="res://assets/textures/Grass_04/Grass_04_basecolor.png" id="13_sctni"]
+[ext_resource type="Texture2D" uid="uid://dpskrp31e5nro" path="res://assets/textures/Grass_04/Grass_04_height.png" id="14_l0o6m"]
+[ext_resource type="Texture2D" uid="uid://dprvdhwoiciwa" path="res://assets/textures/Grass_04/Grass_04_normal.png" id="15_8wnvo"]
+[ext_resource type="Texture2D" uid="uid://cvlmripbpj5lw" path="res://assets/textures/Grass_04/Grass_04_roughness.png" id="16_50ym6"]
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_bei8v"]
+albedoTexture = ExtResource("1_5ur88")
+normalTexture = ExtResource("3_w6tcg")
+roughnessTexture = ExtResource("4_oot3s")
+heightTexture = ExtResource("2_r0eok")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_pf5fy"]
+albedoTexture = ExtResource("5_h8s57")
+normalTexture = ExtResource("7_6a3id")
+roughnessTexture = ExtResource("8_bj8ky")
+heightTexture = ExtResource("6_pf5fy")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_8744f"]
+albedoTexture = ExtResource("9_4s6tp")
+normalTexture = ExtResource("11_oqdvu")
+roughnessTexture = ExtResource("12_hl6y2")
+heightTexture = ExtResource("10_vtrdk")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_4xho8"]
+albedoTexture = ExtResource("13_sctni")
+normalTexture = ExtResource("15_8wnvo")
+roughnessTexture = ExtResource("16_50ym6")
+heightTexture = ExtResource("14_l0o6m")
+
+[sub_resource type="TextureSetsResource" id="TextureSetsResource_7wfjr"]
+textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_bei8v"), SubResource("TextureSetResource_pf5fy"), SubResource("TextureSetResource_8744f"), SubResource("TextureSetResource_4xho8")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_7wfjr"]
 heightMapImage = ExtResource("1_0u3o1")
+splatmapsImage = Array[Image]([ExtResource("6_h8s57")])
 
 [sub_resource type="ZonesResource" id="ZonesResource_bei8v"]
 zones = Array[ZoneResource]([SubResource("ZoneResource_7wfjr")])
@@ -14,6 +59,7 @@ zones = Array[ZoneResource]([SubResource("ZoneResource_7wfjr")])
 dataPath = "res://scenes/environment/side_terrains/EnvTerrain"
 zonesSize = 50
 lodRowsPerLevel = 20
+textureSets = SubResource("TextureSetsResource_7wfjr")
 terrainZones = SubResource("ZonesResource_bei8v")
 physics_interpolation_mode = 2
 metadata/_edit_lock_ = true

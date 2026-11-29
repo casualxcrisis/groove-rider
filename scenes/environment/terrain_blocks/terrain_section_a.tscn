@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://3muqu28tk4k7"]
 
 [ext_resource type="PackedScene" uid="uid://dwujt2k6s6o3" path="res://scenes/environment/side_terrains/env_terrain.tscn" id="1_djmla"]
+[ext_resource type="PackedScene" uid="uid://bpql52qj7vm4l" path="res://scenes/pickups/large_water_pickup.tscn" id="2_8744f"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_vbswv"]
 size = Vector2(49.925, 48.955)
@@ -17,4 +18,7 @@ mesh = SubResource("PlaneMesh_vbswv")
 shape = SubResource("ConcavePolygonShape3D_djmla")
 
 [node name="EnvTerrain" parent="." unique_id=1663571455 instance=ExtResource("1_djmla")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05057478, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8071656, 0)
+
+[node name="LargeWaterPickup" parent="." unique_id=1019336120 instance=ExtResource("2_8744f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8662634, 1.7577596, 17.44802)

@@ -12,9 +12,9 @@ radiance_size = 2
 
 [sub_resource type="Environment" id="Environment_0yd1l"]
 background_mode = 2
-background_energy_multiplier = 3.81
+background_energy_multiplier = 3.59
 sky = SubResource("Sky_kps3k")
-sky_rotation = Vector3(0, 3.1415927, 0)
+sky_rotation = Vector3(0, 3.0368729, 0)
 ambient_light_source = 3
 ambient_light_energy = 2.51
 reflected_light_source = 2
@@ -24,6 +24,7 @@ fog_mode = 1
 fog_density = 1.0
 fog_sky_affect = 0.041
 fog_depth_curve = 0.6597542
+fog_depth_begin = 40.3
 volumetric_fog_density = 1.0
 volumetric_fog_emission_energy = 566.15
 volumetric_fog_sky_affect = 0.0
