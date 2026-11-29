@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dwujt2k6s6o3"]
+
+[ext_resource type="Image" uid="uid://c7dtwchf05br0" path="res://scenes/environment/side_terrains/EnvTerrain/Heightmap_0_0.res" id="1_0u3o1"]
+
+[sub_resource type="ZoneResource" id="ZoneResource_7wfjr"]
+heightMapImage = ExtResource("1_0u3o1")
+
+[sub_resource type="ZonesResource" id="ZonesResource_bei8v"]
+zones = Array[ZoneResource]([SubResource("ZoneResource_7wfjr")])
+
+[node name="EnvTerrain" type="Node3D" unique_id=1663571455]
+
+[node name="TerraBrush" type="TerraBrush" parent="." unique_id=226139290]
+dataPath = "res://scenes/environment/side_terrains/EnvTerrain"
+zonesSize = 50
+lodRowsPerLevel = 20
+terrainZones = SubResource("ZonesResource_bei8v")
+physics_interpolation_mode = 2
+metadata/_edit_lock_ = true

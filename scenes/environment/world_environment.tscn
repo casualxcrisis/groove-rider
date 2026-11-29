@@ -1,11 +1,10 @@
 [gd_scene format=3 uid="uid://cn2bkf3yrc4xm"]
 
-[ext_resource type="Texture2D" uid="uid://chs6euop356e1" path="res://addons/PSX_Sky_Sampler/Equirect_2048x1024/Silent_Fog.png" id="1_r6rh3"]
+[ext_resource type="Texture2D" uid="uid://gdf3n8gngw51" path="res://addons/PSX_Sky_Sampler/Equirect_1024x512/Sunset_Orange.png" id="1_r6rh3"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_k6y6a"]
 panorama = ExtResource("1_r6rh3")
-filter = false
-energy_multiplier = 0.2
+energy_multiplier = 0.3
 
 [sub_resource type="Sky" id="Sky_kps3k"]
 sky_material = SubResource("PanoramaSkyMaterial_k6y6a")
@@ -13,13 +12,20 @@ radiance_size = 2
 
 [sub_resource type="Environment" id="Environment_0yd1l"]
 background_mode = 2
-background_energy_multiplier = 2.38
+background_energy_multiplier = 3.81
 sky = SubResource("Sky_kps3k")
 sky_rotation = Vector3(0, 3.1415927, 0)
-tonemap_mode = 3
-volumetric_fog_enabled = true
+ambient_light_source = 3
+ambient_light_energy = 2.51
+reflected_light_source = 2
+tonemap_exposure = 0.9
+fog_enabled = true
+fog_mode = 1
+fog_density = 1.0
+fog_sky_affect = 0.041
+fog_depth_curve = 0.6597542
 volumetric_fog_density = 1.0
-volumetric_fog_length = 256.0
+volumetric_fog_emission_energy = 566.15
 volumetric_fog_sky_affect = 0.0
 adjustment_enabled = true
 adjustment_brightness = 1.31

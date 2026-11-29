@@ -16,9 +16,6 @@ var big_fire_pts = 15
 ###Pickups###
 var small_water = 10
 var big_water = 20 
-var score_mult_bool = false
-var water_mult_bool = false
-
 
 
 ###Timer Attributes###

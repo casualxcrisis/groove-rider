@@ -115,4 +115,6 @@ unique_name_in_owner = true
 stream = ExtResource("9_wvac4")
 volume_db = -5.614
 
+[node name="SplashCollision" type="AudioStreamPlayer3D" parent="." unique_id=1022606621]
+
 [connection signal="body_entered" from="HurtPickupZone" to="PlayerVision/CanvasLayer/InGameUI/WaterLvlHUD/GameTimer" method="_on_hurt_pickup_zone_body_entered"]

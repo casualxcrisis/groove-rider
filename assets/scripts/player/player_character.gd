@@ -27,7 +27,6 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		target_velocity.y = jump_force
 	move_and_slide()
-	print(Global.score_mult_bool)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:

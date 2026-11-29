@@ -9,6 +9,6 @@
 [node name="WorldEnvironment" parent="." unique_id=931535047 instance=ExtResource("1_48shk")]
 
 [node name="PlayerCharacter" parent="." unique_id=55011062 instance=ExtResource("2_61ut7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1977654, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1977654, -4.8570666)
 
 [node name="TerrainController" parent="." unique_id=1294754619 instance=ExtResource("3_61a2o")]

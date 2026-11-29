@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bb1qiljbl88hl"]
+
+[ext_resource type="Texture2D" uid="uid://rc5on8lc81ag" path="res://assets/graphics/instructions.svg" id="1_yuf4w"]
+[ext_resource type="Shader" uid="uid://cvs1l6funi6ld" path="res://assets/shaders/crt.gdshader" id="2_cp1xb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8ryat"]
+shader = ExtResource("2_cp1xb")
+shader_parameter/curvature = 0.158000007505
+shader_parameter/corner_radius = 0.06
+shader_parameter/border_color = Color(0, 0, 0, 1)
+shader_parameter/scanlines = 0.5950000282625
+shader_parameter/scanline_size = 2.878000041705
+shader_parameter/vignette = 0.0
+shader_parameter/brightness = 1.1
+shader_parameter/rgb_mask = false
+shader_parameter/mask_strength = 0.3
+
+[node name="Instructions" type="Node2D" unique_id=1970740975]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=820842855]
+offset_right = 1166.0
+offset_bottom = 678.0
+texture = ExtResource("1_yuf4w")
+expand_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=962414170]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1234032899]
+material = SubResource("ShaderMaterial_8ryat")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true

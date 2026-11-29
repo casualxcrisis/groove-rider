@@ -21,13 +21,54 @@ shader = ExtResource("1_lf6v4")
 shader_parameter/albedo_texture = ExtResource("2_qxap0")
 shader_parameter/noise_texture = SubResource("NoiseTexture2D_sc5ad")
 shader_parameter/uv_offset = Vector2(0, 0)
-shader_parameter/intensity = 0.7
+shader_parameter/intensity = -0.78
 shader_parameter/framerate = 60.01
 shader_parameter/resolution = 64.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_0yd1l"]
 material = SubResource("ShaderMaterial_kps3k")
 size = Vector2(10, 10)
+
+[sub_resource type="Animation" id="Animation_w6nej"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.492]
+}
+
+[sub_resource type="Animation" id="Animation_suxfh"]
+resource_name = "init"
+length = 1.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OmniLight3D:light_energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.06827924, 0.13655847, 0.2, 0.28165185, 0.3157915, 0.4011405, 0.43333334, 0.47795466, 0.5291641, 0.5718386, 0.62304807, 0.7, 0.75107163, 0.81081593, 0.8534905, 0.896165, 0.9388395, 1.0071187, 1.0666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.492, 2.181, 1.557, 3.871, 3.465, 5.623, 2.621, 4.426, 6.443, 3.889, 2.581, 3.783, 1.277, 3.369, 2.818, 3.905, 2.76, 3.872, 2.997, 3.924]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q8e8i"]
+_data = {
+&"RESET": SubResource("Animation_w6nej"),
+&"init": SubResource("Animation_suxfh")
+}
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_kps3k"]
+size = Vector2(5.195, 6.605)
 
 [node name="BigFire" type="StaticBody3D" unique_id=1334054306 groups=["big_fire"]]
 
@@ -45,9 +86,17 @@ volume_db = -17.944
 autoplay = true
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1142436884]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5036025, 0)
-light_color = Color(1, 0.3882353, 0.2784314, 1)
-light_energy = 2.926
-light_indirect_energy = 7.667
-light_volumetric_fog_energy = 3.988
-light_size = 0.361
+light_color = Color(0.96884614, 0.4298391, 0.20444763, 1)
+light_energy = 1.492
+light_indirect_energy = 3.608
+light_size = 0.568
+omni_range = 8.342
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1402466330]
+libraries/ = SubResource("AnimationLibrary_q8e8i")
+autoplay = &"init"
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1881706894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0964756, 0)
+visible = false
+mesh = SubResource("PlaneMesh_kps3k")
