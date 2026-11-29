@@ -10,6 +10,12 @@ func _process(_delta: float) -> void:
 	#print(%GameTimer.time_left)
 	if %GameTimer.time_left == 0.0:
 		get_tree().change_scene_to_file("res://levels/temp_game_over.tscn")
+	if Global.score_mult_bool:
+		_score_mult_buffer()
+
+func _score_mult_buffer():
+	await get_tree().create_timer(10).timeout #needs to be fixed - something with this timer is not behaving
+	Global.score_mult_bool = false
 
 
 func _on_hurt_pickup_zone_body_entered(body: Node3D) -> void:
@@ -45,3 +51,9 @@ func _on_hurt_pickup_zone_body_entered(body: Node3D) -> void:
 		body.queue_free()
 	elif body.is_in_group("death_obstacle"):
 		get_tree().change_scene_to_file("res://levels/temp_game_over.tscn")
+	elif body.is_in_group("score_mult"):
+		if Global.score_mult_bool:
+			pass
+		else:
+			Global.score_mult_bool = true
+		body.queue_free()

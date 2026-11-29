@@ -13,7 +13,7 @@ var TerrainBlocks: Array = []
 var terrain_belt: Array[MeshInstance3D] = []
 @export var terrain_velocity: float = 15.0
 ## The number of blocks to keep rendered to the viewport
-@export var num_terrain_blocks = 10
+@export var num_terrain_blocks = 2
 ## Path to directory holding the terrain block scenes
 @export_dir var terrain_blocks_path = "res://scenes/environment/terrain_blocks/"
 

@@ -36,6 +36,7 @@ small_water=""
 big_fire=""
 small_fire=""
 death_obstacle=""
+score_mult=""
 
 [input]
 

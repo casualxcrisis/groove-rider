@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://3muqu28tk4k7"]
+
+[ext_resource type="PackedScene" uid="uid://bk3eol76l2h1b" path="res://scenes/environment/side_terrains/side_terrain_a.tscn" id="1_djmla"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_vbswv"]
+size = Vector2(25, 29)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_vbswv"]
+data = PackedVector3Array(11.0275, 0, 16.9475, -11.0275, 0, 16.9475, 11.0275, 0, -16.9475, -11.0275, 0, 16.9475, -11.0275, 0, -16.9475, 11.0275, 0, -16.9475)
+
+[node name="TerrainSectionA" type="MeshInstance3D" unique_id=1325330872]
+mesh = SubResource("PlaneMesh_vbswv")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1354111366]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1482777233]
+shape = SubResource("ConcavePolygonShape3D_vbswv")
+
+[node name="SideTerrainA" parent="." unique_id=1440008374 instance=ExtResource("1_djmla")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23642826, 0)
