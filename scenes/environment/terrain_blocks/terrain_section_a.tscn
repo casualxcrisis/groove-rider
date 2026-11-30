@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bkwtyavyx0122" path="res://scenes/environment/trees/birch_c.tscn" id="7_5qtid"]
 [ext_resource type="PackedScene" uid="uid://bukndlm3ngpeb" path="res://scenes/environment/trees/birch_b.tscn" id="8_ttmtu"]
 [ext_resource type="PackedScene" uid="uid://dnvv63j1cuubr" path="res://scenes/environment/trees/log_a.tscn" id="9_1efa8"]
+[ext_resource type="PackedScene" uid="uid://1dcfed1djf3x" path="res://scenes/environment/deco_trees/deco_scot_pine_a.tscn" id="10_iqxdd"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_vbswv"]
 size = Vector2(49.925, 48.955)
@@ -56,3 +57,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9503617, 0.9236413, 18.3478
 
 [node name="LogA" parent="." unique_id=513999611 instance=ExtResource("9_1efa8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8670797, 0.9106868, 8.008948)
+
+[node name="DecoScotPineA" parent="." unique_id=647206160 instance=ExtResource("10_iqxdd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.448559, 0.29775953, 23.677132)
+
+[node name="DecoScotPineA2" parent="." unique_id=2065407540 instance=ExtResource("10_iqxdd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.942938, 2.716689, 18.54975)
