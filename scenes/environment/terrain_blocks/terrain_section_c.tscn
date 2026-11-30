@@ -1,0 +1,303 @@
+[gd_scene format=3 uid="uid://ce5ehkjb27qrt"]
+
+[ext_resource type="PackedScene" uid="uid://dwujt2k6s6o3" path="res://scenes/environment/side_terrains/env_terrain.tscn" id="1_jhkdj"]
+[ext_resource type="PackedScene" uid="uid://1dcfed1djf3x" path="res://scenes/environment/deco_trees/deco_scot_pine_a.tscn" id="2_dpetx"]
+[ext_resource type="PackedScene" uid="uid://d0gaj6d7538n8" path="res://scenes/environment/deco_trees/deco_scot_pine_g_burnt.tscn" id="3_2hvvq"]
+[ext_resource type="PackedScene" uid="uid://b41c66h7omelp" path="res://scenes/environment/deco_trees/deco_stump.tscn" id="4_72cb8"]
+[ext_resource type="PackedScene" uid="uid://fvpambxcy7da" path="res://scenes/environment/deco_trees/deco_picea_c.tscn" id="5_rp3vj"]
+[ext_resource type="PackedScene" uid="uid://bvgwu5yhi1jeu" path="res://scenes/environment/deco_trees/deco_scot_pine_b.tscn" id="6_1dsty"]
+[ext_resource type="PackedScene" uid="uid://c3bletfhbfy77" path="res://scenes/environment/deco_trees/deco_pine_burnt.tscn" id="7_7a6wr"]
+[ext_resource type="PackedScene" uid="uid://dp1y7aker4wct" path="res://scenes/environment/deco_trees/deco_scot_pine_topless.tscn" id="8_3js21"]
+[ext_resource type="PackedScene" uid="uid://dl2dpbh7ud830" path="res://scenes/environment/deco_trees/deco_burn_picea.tscn" id="9_jfp00"]
+[ext_resource type="PackedScene" uid="uid://b6a26xqocr8wh" path="res://scenes/environment/fire/fire.tscn" id="10_l2djd"]
+[ext_resource type="PackedScene" uid="uid://vxhhw5ac8om" path="res://scenes/environment/deco_trees/deco_picea_b.tscn" id="11_hipu5"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_vbswv"]
+size = Vector2(49.925, 48.955)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_djmla"]
+data = PackedVector3Array(24.5625, 0, 14.5, -24.5625, 0, 14.5, 24.5625, 0, -14.5, -24.5625, 0, 14.5, -24.5625, 0, -14.5, 24.5625, 0, -14.5)
+
+[node name="TerrainSectionA" type="MeshInstance3D" unique_id=1325330872]
+mesh = SubResource("PlaneMesh_vbswv")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=642336677]
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=193772383]
+shape = SubResource("ConcavePolygonShape3D_djmla")
+
+[node name="EnvTerrain" parent="." unique_id=1663571455 instance=ExtResource("1_jhkdj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8071656, 0)
+
+[node name="Decoration" type="Node3D" parent="." unique_id=1765912819]
+
+[node name="DecoScotPineA" parent="Decoration" unique_id=647206160 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.448559, 0.29775953, 23.677132)
+
+[node name="DecoScotPineA2" parent="Decoration" unique_id=2065407540 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.942938, 2.716689, 18.54975)
+
+[node name="DecoScotPineG" parent="Decoration" unique_id=780108629 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.181612, 1.2525072, 20.932266)
+
+[node name="DecoStump" parent="Decoration" unique_id=1369493808 instance=ExtResource("4_72cb8")]
+transform = Transform3D(0.9505921, 0.3104427, 0, -0.3104427, 0.9505921, 0, 0, 0, 1, -16.26052, 1.5203248, 18.82777)
+
+[node name="DecoPiceaC" parent="Decoration" unique_id=954430560 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.9116561, 0, 0, 0, 1.9099718, -0.08023086, 0, 0.08023086, 1.9099718, -22.659912, 4.935552, 23.625576)
+
+[node name="DecoScotPineA3" parent="Decoration" unique_id=86079338 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.597454, 8.328448, 19.902596)
+
+[node name="DecoScotPineB" parent="Decoration" unique_id=1973005569 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.406815, 11.41954, 16.86446)
+
+[node name="DecoScotPineG2" parent="Decoration" unique_id=1759663956 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.328403, 10.659128, 13.4123)
+
+[node name="DecoPineBurnt" parent="Decoration" unique_id=1167433460 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.622046, 5.3033137, 12.231547)
+
+[node name="DecoPiceaC2" parent="Decoration" unique_id=1362155478 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(2.265, 0, 0, 0, 2.265, 0, 0, 0, 2.265, -15.933278, 1.3264205, 14.935158)
+
+[node name="DecoScotPineG3" parent="Decoration" unique_id=808673972 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.002817, 3.2883704, 8.177355)
+
+[node name="DecoScotPineTopless" parent="Decoration" unique_id=560315534 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.655666, 5.9027042, 5.0264835)
+
+[node name="DecoPiceaC3" parent="Decoration" unique_id=1745174004 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.755625, 12.295489, 10.461939)
+
+[node name="DecoBurnPicea" parent="Decoration" unique_id=1255622571 instance=ExtResource("9_jfp00")]
+transform = Transform3D(2.075, 0, 0, 0, 2.075, 0, 0, 0, 2.075, -21.011671, 8.681488, 14.873818)
+
+[node name="Fire" parent="Decoration" unique_id=1400787278 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.839329, 9.114223, 12.248506)
+
+[node name="DecoScotPineA4" parent="Decoration" unique_id=479996660 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.923143, 10.301717, 6.6366353)
+
+[node name="DecoScotPineTopless2" parent="Decoration" unique_id=21947548 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.872921, 9.305376, 11.490576)
+
+[node name="DecoScotPineB2" parent="Decoration" unique_id=461881503 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.42031, 12.239025, 11.93866)
+
+[node name="DecoPiceaC4" parent="Decoration" unique_id=1693278088 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.32, 0, 0, 0, 1.32, 0, 0, 0, 1.32, -23.288288, 9.185589, 0.48219275)
+
+[node name="DecoPiceaC5" parent="Decoration" unique_id=1195812119 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(0.82, 0, 0, 0, 0.82, 0, 0, 0, 0.82, -21.539478, 9.034899, 3.2593856)
+
+[node name="DecoPiceaC6" parent="Decoration" unique_id=2077500648 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.50972, 9.802009, -9.440355)
+
+[node name="DecoPiceaC7" parent="Decoration" unique_id=1199015114 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.665, 0, 0, 0, 1.665, 0, 0, 0, 1.665, -18.166416, 5.509879, 1.2709048)
+
+[node name="DecoPiceaC8" parent="Decoration" unique_id=2032378632 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.635, 0, 0, 0, 1.635, 0, 0, 0, 1.635, -22.347864, 9.055644, -14.546907)
+
+[node name="DecoPiceaB" parent="Decoration" unique_id=1631748478 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.82477, 3.8331761, -16.005186)
+
+[node name="DecoScotPineGBurnt" parent="Decoration" unique_id=1718775377 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.331758, 2.019525, -12.953768)
+
+[node name="DecoScotPineGBurnt2" parent="Decoration" unique_id=1108042359 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.335146, 5.7445264, -3.3617024)
+
+[node name="DecoScotPineGBurnt3" parent="Decoration" unique_id=203686617 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.825024, 1.8593841, -2.1785681)
+
+[node name="DecoScotPineB3" parent="Decoration" unique_id=487202305 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.805422, 2.2895284, -8.113017)
+
+[node name="DecoScotPineB4" parent="Decoration" unique_id=1697017949 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.414288, 7.304349, 8.181039)
+
+[node name="DecoScotPineTopless3" parent="Decoration" unique_id=1961319441 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.766045, 8.073723, 4.720343)
+
+[node name="Fire2" parent="Decoration" unique_id=1209344245 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.378187, 13.345229, 14.855711)
+
+[node name="Fire3" parent="Decoration" unique_id=1527812183 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.411106, 11.762222, 14.996678)
+
+[node name="DecoScotPineTopless4" parent="Decoration" unique_id=1627903429 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.793598, 5.2264147, -1.7976391)
+
+[node name="DecoScotPineB5" parent="Decoration" unique_id=382658507 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.839315, 10.492789, -6.5523725)
+
+[node name="DecoScotPineA5" parent="Decoration" unique_id=1189997213 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.242447, 10.220623, 2.8016622)
+
+[node name="DecoScotPineGBurnt4" parent="Decoration" unique_id=398275957 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.803009, 4.579921, -6.7906685)
+
+[node name="DecoScotPineA6" parent="Decoration" unique_id=1029308268 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.605894, 10.042467, -2.1200767)
+
+[node name="Fire4" parent="Decoration" unique_id=1405245957 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.664469, 7.6751156, 5.0156465)
+
+[node name="DecoScotPineB6" parent="Decoration" unique_id=11283172 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.384235, 9.456927, -12.174408)
+
+[node name="DecoScotPineA7" parent="Decoration" unique_id=968270921 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.557907, 8.022686, -19.153543)
+
+[node name="DecoPineBurnt2" parent="Decoration" unique_id=2072750186 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.047327, 4.904934, -20.097666)
+
+[node name="DecoScotPineA8" parent="Decoration" unique_id=1234461810 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.481613, 4.631529, -23.3623)
+
+[node name="DecoPiceaB2" parent="Decoration" unique_id=850781918 instance=ExtResource("11_hipu5")]
+transform = Transform3D(2.105, 0, 0, 0, 2.105, 0, 0, 0, 2.105, -20.082966, 6.079764, -13.8086815)
+
+[node name="DecoPiceaB3" parent="Decoration" unique_id=2022554416 instance=ExtResource("11_hipu5")]
+transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -19.488855, 3.063366, -22.067387)
+
+[node name="DecoPiceaB4" parent="Decoration" unique_id=1470636843 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.65, 0, 0, 0, 1.65, 0, 0, 0, 1.65, -14.538068, 2.1004443, 7.3518276)
+
+[node name="DecoPiceaB5" parent="Decoration" unique_id=1504064431 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.565, 0, 0, 0, 1.565, 0, 0, 0, 1.565, 17.42468, 7.634922, -24.178265)
+
+[node name="DecoPiceaC9" parent="Decoration" unique_id=240048238 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.71, 0, 0, 0, 1.71, 0, 0, 0, 1.71, 12.961211, 1.1896529, -23.042011)
+
+[node name="DecoPiceaB6" parent="Decoration" unique_id=914648318 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.625, 0, 0, 0, 1.625, 0, 0, 0, 1.625, 22.012177, 4.4308515, -19.411726)
+
+[node name="DecoPiceaC10" parent="Decoration" unique_id=1933689829 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.96, 0, 0, 0, 1.96, 0, 0, 0, 1.96, 16.332539, 2.8141327, -12.350083)
+
+[node name="DecoScotPineA9" parent="Decoration" unique_id=320099874 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.812895, 5.8587437, -2.0978272)
+
+[node name="DecoScotPineB7" parent="Decoration" unique_id=186992088 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.039333, 6.4022417, 1.8169286)
+
+[node name="DecoScotPineA10" parent="Decoration" unique_id=573225424 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.803123, 1.5320406, -5.3605824)
+
+[node name="DecoScotPineTopless5" parent="Decoration" unique_id=1933794012 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.209921, 1.565328, -19.824524)
+
+[node name="DecoScotPineTopless6" parent="Decoration" unique_id=2145518312 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.959382, 3.9106774, -16.356817)
+
+[node name="DecoStump2" parent="Decoration" unique_id=1042186622 instance=ExtResource("4_72cb8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.251786, 1.4371338, -14.635055)
+
+[node name="DecoPiceaB7" parent="Decoration" unique_id=517696778 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.475, 0, 0, 0, 1.475, 0, 0, 0, 1.475, 15.939983, 2.3308206, -1.339992)
+
+[node name="DecoPineBurnt3" parent="Decoration" unique_id=1198992307 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1.43, 0, 0, 0, 1.43, 0, 0, 0, 1.43, 19.420635, 7.8012047, -15.91149)
+
+[node name="DecoScotPineA11" parent="Decoration" unique_id=136647197 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1.305, 0, 0, 0, 1.305, 0, 0, 0, 1.305, 20.617441, 4.2356925, -21.69534)
+
+[node name="DecoScotPineB8" parent="Decoration" unique_id=1091379441 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1.265, 0, 0, 0, 1.265, 0, 0, 0, 1.265, 21.66656, 5.1920924, -10.4201765)
+
+[node name="DecoPiceaB8" parent="Decoration" unique_id=101786610 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.64, 0, 0, 0, 1.64, 0, 0, 0, 1.64, 19.858494, 6.5265536, -13.147447)
+
+[node name="DecoScotPineTopless7" parent="Decoration" unique_id=433731830 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.223038, 1.4874959, -19.59629)
+
+[node name="DecoScotPineB9" parent="Decoration" unique_id=808265566 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.6336, 6.488289, -7.4954815)
+
+[node name="DecoPiceaC11" parent="Decoration" unique_id=860534188 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.473057, 6.63197, -9.196045)
+
+[node name="DecoPineBurnt4" parent="Decoration" unique_id=718865042 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.819283, 7.0294127, -6.661117)
+
+[node name="DecoScotPineB10" parent="Decoration" unique_id=1828766596 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.121013, 1.3287263, 7.1110334)
+
+[node name="DecoScotPineTopless8" parent="Decoration" unique_id=911926594 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.894442, 1.0514889, 1.5276893)
+
+[node name="DecoPineBurnt5" parent="Decoration" unique_id=2024450947 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1.385, 0, 0, 0, 1.385, 0, 0, 0, 1.385, 13.312973, 0.52978325, 3.6135807)
+
+[node name="DecoPiceaB9" parent="Decoration" unique_id=1218862331 instance=ExtResource("11_hipu5")]
+transform = Transform3D(2.285, 0, 0, 0, 2.285, 0, 0, 0, 2.285, 12.847285, 1.0235726, 10.614532)
+
+[node name="DecoPiceaB10" parent="Decoration" unique_id=1452975440 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.003344, 5.4841933, 0.09270407)
+
+[node name="DecoPiceaB11" parent="Decoration" unique_id=691395724 instance=ExtResource("11_hipu5")]
+transform = Transform3D(1.515, 0, 0, 0, 1.515, 0, 0, 0, 1.515, 18.810595, 7.3556857, 3.8616238)
+
+[node name="DecoPineBurnt6" parent="Decoration" unique_id=2035591260 instance=ExtResource("7_7a6wr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.154448, 9.770991, 20.022985)
+
+[node name="DecoStump3" parent="Decoration" unique_id=1089575009 instance=ExtResource("4_72cb8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.57477, 0.6834781, 16.294167)
+
+[node name="DecoScotPineTopless9" parent="Decoration" unique_id=579568359 instance=ExtResource("8_3js21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.260591, 1.9374115, 12.473842)
+
+[node name="DecoScotPineB11" parent="Decoration" unique_id=1187301383 instance=ExtResource("6_1dsty")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.035507, 0.9468622, 17.16186)
+
+[node name="DecoPiceaC12" parent="Decoration" unique_id=1289015489 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.514589, 1.3705086, 23.11236)
+
+[node name="DecoPiceaC13" parent="Decoration" unique_id=1025565389 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1.805, 0, 0, 0, 1.805, 0, 0, 0, 1.805, 12.50742, 1.2130749, 20.041433)
+
+[node name="DecoPiceaC14" parent="Decoration" unique_id=1321083400 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.458563, 7.72471, 20.468622)
+
+[node name="DecoScotPineA12" parent="Decoration" unique_id=2034723896 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.614157, 9.308582, 17.085545)
+
+[node name="DecoScotPineGBurnt5" parent="Decoration" unique_id=102061467 instance=ExtResource("3_2hvvq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.399849, 7.725049, 9.869885)
+
+[node name="DecoScotPineA13" parent="Decoration" unique_id=655754696 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.320429, 8.671563, 11.551065)
+
+[node name="DecoBurnPicea2" parent="Decoration" unique_id=206265585 instance=ExtResource("9_jfp00")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.948875, 8.8489, 15.037837)
+
+[node name="DecoPiceaC15" parent="Decoration" unique_id=1194229349 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.125725, 9.732677, 15.3764)
+
+[node name="DecoScotPineA14" parent="Decoration" unique_id=1890819490 instance=ExtResource("2_dpetx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.960083, 6.269742, 6.8222375)
+
+[node name="DecoPiceaC16" parent="Decoration" unique_id=1102396915 instance=ExtResource("5_rp3vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.92994, 0.6609733, 14.1279125)
+
+[node name="Fire5" parent="Decoration" unique_id=431723824 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05306, 5.370656, 3.923819)
+
+[node name="Fire6" parent="Decoration" unique_id=1559920556 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.953997, 13.460475, 20.033373)
+
+[node name="Fire7" parent="Decoration" unique_id=1398021263 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.06961, 2.0209167, -14.581459)
+
+[node name="Fire8" parent="Decoration" unique_id=1571099239 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.082155, 12.172652, -15.762055)
+
+[node name="Fire9" parent="Decoration" unique_id=617542534 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.082155, 13.681341, -15.762055)
+
+[node name="Fire10" parent="Decoration" unique_id=661807524 instance=ExtResource("10_l2djd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.651142, 7.319966, -2.278636)

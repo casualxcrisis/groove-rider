@@ -3,22 +3,25 @@
 [ext_resource type="Texture2D" uid="uid://diqfm8t2mf5mv" path="res://assets/graphics/start-screen.svg" id="1_0ettg"]
 [ext_resource type="Script" uid="uid://iifjtrem8evd" path="res://assets/scripts/ui/main_menu.gd" id="1_6ymyu"]
 [ext_resource type="FontFile" uid="uid://dntve32wur27g" path="res://assets/fonts/WaterSplash-w1gWw.ttf" id="2_duh7t"]
-[ext_resource type="Shader" uid="uid://cvs1l6funi6ld" path="res://assets/shaders/crt.gdshader" id="4_7rktv"]
 [ext_resource type="Texture2D" uid="uid://rc5on8lc81ag" path="res://assets/graphics/instructions.svg" id="4_nwbki"]
 [ext_resource type="AudioStream" uid="uid://i8gao4gyo6ih" path="res://assets/music/How Did We Do.ogg" id="5_3ye4h"]
 [ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="5_pppj1"]
+[ext_resource type="Shader" uid="uid://dh4rpgigokwlj" path="res://assets/shaders/anothercrt.gdshader" id="6_pppj1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3ye4h"]
-shader = ExtResource("4_7rktv")
-shader_parameter/curvature = 0.158000007505
-shader_parameter/corner_radius = 0.06
-shader_parameter/border_color = Color(0, 0, 0, 1)
-shader_parameter/scanlines = 0.5950000282625
-shader_parameter/scanline_size = 4.5260001199849995
-shader_parameter/vignette = 0.0
-shader_parameter/brightness = 1.1
-shader_parameter/rgb_mask = false
+shader = ExtResource("6_pppj1")
+shader_parameter/curvature = 0.47600002261
+shader_parameter/scanline_strength = 0.35
+shader_parameter/scanline_count = 1080.330048940675
+shader_parameter/scanline_speed = 0.0
 shader_parameter/mask_strength = 0.3
+shader_parameter/mask_size = 3.0
+shader_parameter/chroma_offset = 1.0
+shader_parameter/vignette_strength = 0.6
+shader_parameter/brightness = 1.1
+shader_parameter/flicker = 0.02
+shader_parameter/noise_amount = 0.0630000029925
+shader_parameter/border_color = Color(0, 0, 0, 1)
 
 [node name="MainMenu" type="Node2D" unique_id=1002031328]
 script = ExtResource("1_6ymyu")

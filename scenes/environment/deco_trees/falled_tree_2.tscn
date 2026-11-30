@@ -45,7 +45,9 @@ shadow_mesh = SubResource("ArrayMesh_014gi")
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
 size = Vector3(1.7796936, 0.54992676, 0.6482849)
 
-[node name="FalledTree2" type="StaticBody3D" unique_id=1207361581 groups=["death_obstacle"]]
+[node name="FalledTree2" type="StaticBody3D" unique_id=1207361581 groups=["jump_object"]]
+collision_layer = 2
+collision_mask = 2
 
 [node name="OakBreakB_001" type="MeshInstance3D" parent="." unique_id=1196263919]
 transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, -0.079740345, 0, 0)

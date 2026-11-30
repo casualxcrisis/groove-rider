@@ -12,6 +12,7 @@ var big_fire_cost = 8
 var small_fire_cost = 2
 var small_fire_pts = 5
 var big_fire_pts = 15
+var jump_miss_cost = 10
 
 ###Pickups###
 var small_water = 5

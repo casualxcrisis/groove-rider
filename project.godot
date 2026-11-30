@@ -37,6 +37,7 @@ big_fire=""
 small_fire=""
 death_obstacle=""
 score_mult=""
+jump_object=""
 
 [input]
 

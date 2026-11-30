@@ -8,25 +8,29 @@
 [ext_resource type="Texture2D" uid="uid://82wmldn5g8xe" path="res://assets/textures/bar_frame_64x12overlay.png" id="3_gr6m2"]
 [ext_resource type="Texture2D" uid="uid://b2fg86708diyd" path="res://assets/textures/pixel-art-water-pool-background_nocorners.jpg" id="4_gr6m2"]
 [ext_resource type="Script" uid="uid://cigrwo84hcrnf" path="res://assets/scripts/ui/water_lvl_bar.gd" id="4_wvac4"]
-[ext_resource type="Shader" uid="uid://cvs1l6funi6ld" path="res://assets/shaders/crt.gdshader" id="8_gr6m2"]
 [ext_resource type="AudioStream" uid="uid://bi58fcg8tpsrd" path="res://assets/sounds/water_drop.wav" id="8_ryjgy"]
+[ext_resource type="Shader" uid="uid://dh4rpgigokwlj" path="res://assets/shaders/anothercrt.gdshader" id="9_gr6m2"]
 [ext_resource type="AudioStream" uid="uid://dmjei127rhsvr" path="res://assets/sounds/fire_out.wav" id="9_wvac4"]
+[ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="9_xhqn0"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_kps3k"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0yd1l"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0yd1l"]
-shader = ExtResource("8_gr6m2")
+shader = ExtResource("9_gr6m2")
 shader_parameter/curvature = 0.066000003135
-shader_parameter/corner_radius = 0.06
-shader_parameter/border_color = Color(0, 0, 0, 1)
-shader_parameter/scanlines = 0.5950000282625
-shader_parameter/scanline_size = 4.3290001106275
-shader_parameter/vignette = 0.0
-shader_parameter/brightness = 1.1
-shader_parameter/rgb_mask = false
+shader_parameter/scanline_strength = 0.35
+shader_parameter/scanline_count = 953.95604293791
+shader_parameter/scanline_speed = 0.0
 shader_parameter/mask_strength = 0.3
+shader_parameter/mask_size = 3.0
+shader_parameter/chroma_offset = 1.0
+shader_parameter/vignette_strength = 0.6
+shader_parameter/brightness = 1.1
+shader_parameter/flicker = 0.0070000003325
+shader_parameter/noise_amount = 0.13200000627
+shader_parameter/border_color = Color(0, 0, 0, 1)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sc5ad"]
 radius = 0.675
@@ -93,6 +97,19 @@ theme_override_fonts/font = ExtResource("2_0icub")
 theme_override_font_sizes/font_size = 50
 script = ExtResource("2_s66ro")
 
+[node name="JumpMiss" type="RichTextLabel" parent="PlayerVision/CanvasLayer/InGameUI" unique_id=64560116]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 222.0
+offset_top = -436.0
+offset_right = 980.0
+offset_bottom = -182.0
+theme_override_fonts/normal_font = ExtResource("9_xhqn0")
+theme_override_font_sizes/normal_font_size = 226
+bbcode_enabled = true
+text = "[color=dark_red][shake rate=20.0 level=40 connected=1 ]MISSED[/shake][/color]"
+
 [node name="ColorRect" type="ColorRect" parent="PlayerVision/CanvasLayer" unique_id=373673201]
 material = SubResource("ShaderMaterial_0yd1l")
 anchors_preset = 15
@@ -103,6 +120,8 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="HurtPickupZone" type="Area3D" parent="." unique_id=1176982973 groups=["player"]]
+collision_layer = 3
+collision_mask = 3
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HurtPickupZone" unique_id=846013412]
 shape = SubResource("CapsuleShape3D_sc5ad")
@@ -119,5 +138,9 @@ stream = ExtResource("9_wvac4")
 volume_db = -5.614
 
 [node name="SplashCollision" type="AudioStreamPlayer3D" parent="." unique_id=1022606621]
+unique_name_in_owner = true
+
+[node name="JumpMissSound" type="AudioStreamPlayer3D" parent="." unique_id=662445084]
+unique_name_in_owner = true
 
 [connection signal="body_entered" from="HurtPickupZone" to="PlayerVision/CanvasLayer/InGameUI/WaterLvlHUD/GameTimer" method="_on_hurt_pickup_zone_body_entered"]
