@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b36gkk4jycgju"]
 
 [ext_resource type="PackedScene" uid="uid://cn2bkf3yrc4xm" path="res://scenes/environment/world_environment.tscn" id="2_e24dv"]
-[ext_resource type="PackedScene" uid="uid://ce8vyb6pdnf8f" path="res://scenes/environment/ground/base_ground.tscn" id="3_b42dc"]
 [ext_resource type="PackedScene" uid="uid://w432ihh47w5h" path="res://scenes/player/player_character.tscn" id="4_b42dc"]
 [ext_resource type="PackedScene" uid="uid://bpql52qj7vm4l" path="res://scenes/pickups/large_water_pickup.tscn" id="8_5shsf"]
 [ext_resource type="PackedScene" uid="uid://dhur0b4l8j6ni" path="res://scenes/pickups/small_water_pickup.tscn" id="9_3mkhn"]
@@ -14,9 +13,6 @@
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.48473, 1, -160.36545)
 
 [node name="WorldEnvironment" parent="." unique_id=931535047 instance=ExtResource("2_e24dv")]
-
-[node name="BaseGround" parent="." unique_id=1080728070 instance=ExtResource("3_b42dc")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.5, 0, -163.5)
 
 [node name="LargeWaterPickup" parent="." unique_id=930654209 instance=ExtResource("8_5shsf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.993408, 1.186698, -182.83926)

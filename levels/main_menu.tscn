@@ -6,6 +6,7 @@
 [ext_resource type="Shader" uid="uid://cvs1l6funi6ld" path="res://assets/shaders/crt.gdshader" id="4_7rktv"]
 [ext_resource type="Texture2D" uid="uid://rc5on8lc81ag" path="res://assets/graphics/instructions.svg" id="4_nwbki"]
 [ext_resource type="AudioStream" uid="uid://i8gao4gyo6ih" path="res://assets/music/How Did We Do.ogg" id="5_3ye4h"]
+[ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="5_pppj1"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3ye4h"]
 shader = ExtResource("4_7rktv")
@@ -13,7 +14,7 @@ shader_parameter/curvature = 0.158000007505
 shader_parameter/corner_radius = 0.06
 shader_parameter/border_color = Color(0, 0, 0, 1)
 shader_parameter/scanlines = 0.5950000282625
-shader_parameter/scanline_size = 2.878000041705
+shader_parameter/scanline_size = 4.5260001199849995
 shader_parameter/vignette = 0.0
 shader_parameter/brightness = 1.1
 shader_parameter/rgb_mask = false
@@ -24,15 +25,13 @@ script = ExtResource("1_6ymyu")
 
 [node name="Background" type="TextureRect" parent="." unique_id=68495692]
 unique_name_in_owner = true
-visible = false
 offset_right = 1157.0
-offset_bottom = 662.0
+offset_bottom = 730.0
 texture = ExtResource("1_0ettg")
 expand_mode = 1
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=1729337144]
 unique_name_in_owner = true
-visible = false
 offset_left = 132.0
 offset_top = 62.0
 offset_right = 1287.0
@@ -45,7 +44,6 @@ text = "[pulse freq=1.0 color=cornflower_blue ease=-2.0][wave amp=50.0 freq:.4.0
 
 [node name="StartMsg" type="RichTextLabel" parent="." unique_id=906386913]
 unique_name_in_owner = true
-visible = false
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -65,16 +63,20 @@ text = "[rainbow freq=1.0 sat=0.8 val=0.8 speed=1.0]Jump to Start[/rainbow]"
 
 [node name="InstructionsPage" type="TextureRect" parent="." unique_id=761374709]
 unique_name_in_owner = true
+visible = false
 offset_right = 1166.0
-offset_bottom = 678.0
+offset_bottom = 729.0
 texture = ExtResource("4_nwbki")
 expand_mode = 1
 
 [node name="InstructionsText" type="Label" parent="." unique_id=1783633482]
+unique_name_in_owner = true
+visible = false
 offset_left = 109.0
 offset_top = 342.0
-offset_right = 1226.0
+offset_right = 1947.0
 offset_bottom = 365.0
+theme_override_fonts/font = ExtResource("5_pppj1")
 text = "You are The Last Drop -- a water spirit charged with protecting the forest. A fire is raging across the land and you're the only one that can stop it! You can extinguish FIRES by passing through them but be careful -- your WATER POWERS are drained "
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=341268429]

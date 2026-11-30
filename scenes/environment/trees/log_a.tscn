@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dnvv63j1cuubr"]
+
+[ext_resource type="ArrayMesh" uid="uid://d3dfcm7gq4xvd" path="res://assets/models/lowPolyNature/WoodLog.obj" id="1_erjb0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
+size = Vector3(2.6989136, 0.4797058, 0.17790413)
+
+[node name="LogA" type="StaticBody3D" unique_id=513999611 groups=["death_obstacle"]]
+
+[node name="WoodLog" type="MeshInstance3D" parent="." unique_id=772898680]
+transform = Transform3D(-6.010316e-08, 0, -1.375, 0, 1.375, 0, 1.375, 0, -6.010316e-08, 0.23514116, -1.1920929e-07, 0.02195394)
+mesh = ExtResource("1_erjb0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1725014368]
+transform = Transform3D(1.375, 0, 0, 0, 1.375, 0, 0, 0, 1.375, 0.39517212, 0.31376648, -0.009889424)
+shape = SubResource("BoxShape3D_0yd1l")

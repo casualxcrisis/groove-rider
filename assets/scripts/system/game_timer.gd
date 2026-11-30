@@ -33,4 +33,4 @@ func _on_hurt_pickup_zone_body_entered(body: Node3D) -> void:
 		%GameTimer.start(%GameTimer.time_left - Global.big_fire_cost)
 		body.queue_free()
 	elif body.is_in_group("death_obstacle"):
-		get_tree().change_scene_to_file("res://levels/temp_game_over.tscn")
+		get_tree().call_deferred("change_scene_to_file", "res://levels/temp_game_over.tscn")

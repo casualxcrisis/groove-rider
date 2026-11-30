@@ -2,6 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://dwujt2k6s6o3" path="res://scenes/environment/side_terrains/env_terrain.tscn" id="1_djmla"]
 [ext_resource type="PackedScene" uid="uid://bpql52qj7vm4l" path="res://scenes/pickups/large_water_pickup.tscn" id="2_8744f"]
+[ext_resource type="PackedScene" uid="uid://ctdbmygbjoy87" path="res://scenes/environment/fire/small_fire.tscn" id="3_0ha7t"]
+[ext_resource type="PackedScene" uid="uid://dafb8hsrit7yi" path="res://scenes/environment/fire/big_fire.tscn" id="4_1efa8"]
+[ext_resource type="PackedScene" uid="uid://dhur0b4l8j6ni" path="res://scenes/pickups/small_water_pickup.tscn" id="5_iqxdd"]
+[ext_resource type="PackedScene" uid="uid://ug2josfu4df1" path="res://scenes/environment/trees/birch_a.tscn" id="6_cfv0e"]
+[ext_resource type="PackedScene" uid="uid://bkwtyavyx0122" path="res://scenes/environment/trees/birch_c.tscn" id="7_5qtid"]
+[ext_resource type="PackedScene" uid="uid://bukndlm3ngpeb" path="res://scenes/environment/trees/birch_b.tscn" id="8_ttmtu"]
+[ext_resource type="PackedScene" uid="uid://dnvv63j1cuubr" path="res://scenes/environment/trees/log_a.tscn" id="9_1efa8"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_vbswv"]
 size = Vector2(49.925, 48.955)
@@ -21,4 +28,31 @@ shape = SubResource("ConcavePolygonShape3D_djmla")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8071656, 0)
 
 [node name="LargeWaterPickup" parent="." unique_id=1019336120 instance=ExtResource("2_8744f")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8662634, 1.7577596, 17.44802)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2776213, 1.7577596, 17.44802)
+
+[node name="SmallFire" parent="." unique_id=1334054306 instance=ExtResource("3_0ha7t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.099824, 1.0080824, 6.986369)
+
+[node name="BigFire" parent="." unique_id=33882989 instance=ExtResource("4_1efa8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2305613, 2.3609533, 4.053838)
+
+[node name="SmallWaterPickup" parent="." unique_id=1115651411 instance=ExtResource("5_iqxdd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.64577, 1.8228909, 10.092438)
+
+[node name="BirchA" parent="." unique_id=876548883 instance=ExtResource("6_cfv0e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.564577, 0.58667314, -2.0316684)
+
+[node name="BirchA2" parent="." unique_id=1446959467 instance=ExtResource("6_cfv0e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1276, 0.9686097, 13.354953)
+
+[node name="BirchC" parent="." unique_id=1839181365 instance=ExtResource("7_5qtid")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.51949, 1.0656747, 5.2602057)
+
+[node name="BirchA3" parent="." unique_id=1246252083 instance=ExtResource("6_cfv0e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2594204, 0.8777243, 4.197678)
+
+[node name="BirchB" parent="." unique_id=1148579672 instance=ExtResource("8_ttmtu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9503617, 0.9236413, 18.347872)
+
+[node name="LogA" parent="." unique_id=513999611 instance=ExtResource("9_1efa8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8670797, 0.9106868, 8.008948)
