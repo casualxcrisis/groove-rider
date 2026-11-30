@@ -2,21 +2,21 @@ extends Node
 
 ###Player###
 var fall_accel = 88
-var jump_force = 18   
+var jump_force = 20   
 var steer_speed = -60
 
 ###Resources and Score###
 var high_score = 0
 var fire_score = 0
-var big_fire_cost = 10
-var small_fire_cost = 5
+var big_fire_cost = 8
+var small_fire_cost = 2
 var small_fire_pts = 5
 var big_fire_pts = 15
 
 ###Pickups###
-var small_water = 10
-var big_water = 20 
+var small_water = 5
+var big_water = 10
 
 
 ###Timer Attributes###
-var base_time = 30.0
+var base_time = 60.0

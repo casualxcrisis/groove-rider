@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://bnuks2lu6rr6j" path="res://assets/sounds/612277__robinhood76__10835-big-fire-loop.wav" id="3_8472u"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
-size = Vector3(0.52490234, 2.5565186, 2.6715631)
+size = Vector3(1.9911499, 2.5772095, 2.6715631)
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_cu4ke"]
 seed = 55
@@ -68,11 +68,7 @@ _data = {
 [node name="SmallFire" type="StaticBody3D" unique_id=1334054306 groups=["small_fire"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1660516178]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0012207031, 1.0326538, -0.07570124)
-shape = SubResource("BoxShape3D_0yd1l")
-
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1887349344]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0012207031, 1.0326538, -0.005897522)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11904907, 1.0429993, -0.07570124)
 shape = SubResource("BoxShape3D_0yd1l")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=934497530]

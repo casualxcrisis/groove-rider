@@ -110,7 +110,9 @@ shadow_mesh = SubResource("ArrayMesh_aowwu")
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
 size = Vector3(1, 4.440277, 1)
 
-[node name="DecoScotPineG" type="StaticBody3D" unique_id=780108629]
+[node name="DecoScotPineGBurnt" type="StaticBody3D" unique_id=780108629]
+collision_layer = 0
+collision_mask = 0
 
 [node name="D_LOD2" type="MeshInstance3D" parent="." unique_id=1237836631]
 transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, 0, 0, -0.0113863945)

@@ -112,6 +112,8 @@ shadow_mesh = SubResource("ArrayMesh_h5uon")
 size = Vector3(1, 4.041992, 1)
 
 [node name="DecoPineBurnt" type="StaticBody3D" unique_id=1167433460]
+collision_layer = 0
+collision_mask = 0
 
 [node name="Scots_Pine_Prop_3" type="MeshInstance3D" parent="." unique_id=126491310]
 transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, -0.14024031, 0, 0)

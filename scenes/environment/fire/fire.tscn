@@ -23,6 +23,7 @@ shader_parameter/resolution = 64.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_0yd1l"]
 material = SubResource("ShaderMaterial_kps3k")
+size = Vector2(4.735, 4.54)
 
 [node name="Fire" type="MeshInstance3D" unique_id=1400787278]
 mesh = SubResource("QuadMesh_0yd1l")

@@ -46,6 +46,8 @@ shadow_mesh = SubResource("ArrayMesh_swqtx")
 size = Vector3(0.4309082, 3.3485718, 0.5600586)
 
 [node name="DecoScotPineTopless" type="StaticBody3D" unique_id=560315534]
+collision_layer = 0
+collision_mask = 0
 
 [node name="Scots_Pine_Prop_1" type="MeshInstance3D" parent="." unique_id=957213186]
 transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, -0.12893593, 0, 0)

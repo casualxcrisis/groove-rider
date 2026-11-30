@@ -109,14 +109,14 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_joajd")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
-size = Vector3(1, 5.2821045, 1)
+size = Vector3(0.39172363, 5.0878296, 0.4467163)
 
-[node name="DecoScotPineB" type="StaticBody3D" unique_id=1973005569]
+[node name="DecoScotPineB" type="StaticBody3D" unique_id=1973005569 groups=["death_obstacle"]]
 
 [node name="B_LOD2" type="MeshInstance3D" parent="." unique_id=619577102]
 transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, 0, -0.070504904, 0.06751633)
 mesh = SubResource("ArrayMesh_6pah7")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2003052984]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5706174, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09185791, 2.5398772, 0.045451313)
 shape = SubResource("BoxShape3D_0yd1l")

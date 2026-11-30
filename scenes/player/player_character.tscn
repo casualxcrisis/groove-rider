@@ -18,7 +18,7 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0yd1l"]
 shader = ExtResource("8_gr6m2")
-shader_parameter/curvature = 0.03600000171
+shader_parameter/curvature = 0.066000003135
 shader_parameter/corner_radius = 0.06
 shader_parameter/border_color = Color(0, 0, 0, 1)
 shader_parameter/scanlines = 0.5950000282625
@@ -58,11 +58,11 @@ offset_bottom = 608.0
 [node name="WaterLvlHUD" type="TextureProgressBar" parent="PlayerVision/CanvasLayer/InGameUI" unique_id=1751432843]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 544.0
-offset_top = 4.0
-offset_right = 715.27
-offset_bottom = 44.0
-max_value = 30.0
+offset_left = 271.0
+offset_top = 30.0
+offset_right = 916.895
+offset_bottom = 70.0
+max_value = 60.0
 rounded = true
 nine_patch_stretch = true
 texture_under = ExtResource("2_t1eku")
@@ -80,10 +80,10 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = 225.0
-offset_top = 6.0
-offset_right = 270.0
-offset_bottom = 57.0
+offset_left = 566.0
+offset_top = -562.0
+offset_right = 611.0
+offset_bottom = -511.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.8558844, 0.66796803, 0.08358414, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)

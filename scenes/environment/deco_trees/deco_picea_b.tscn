@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://boiruy3dulpg1" path="res://assets/models/Vegetation/Trees/Picea Abies/Picea_Abies_B_AtlasAlbedo.png" id="2_0dvws"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
-size = Vector3(0.6621094, 1.934082, 0.71154785)
+size = Vector3(0.31243896, 1.776123, 0.71154785)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhwl7"]
 resource_name = "Picea_Abies_Bark"
@@ -78,10 +78,10 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_epv5u")
 
-[node name="DecoPiceaB" type="StaticBody3D" unique_id=1631748478]
+[node name="DecoPiceaB" type="StaticBody3D" unique_id=1631748478 groups=["death_obstacle"]]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1014567796]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033203125, 0.9576638, 0.038391113)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019989014, 1.0747292, 0.038391113)
 shape = SubResource("BoxShape3D_0yd1l")
 
 [node name="B_LOD1" type="MeshInstance3D" parent="." unique_id=1409391633]
