@@ -13,7 +13,7 @@ signal timer_start
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	%StartCountdown.one_shot = true
-	%StartCountdown.set_wait_time(4)
+	%StartCountdown.set_wait_time(3.1)
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_released("jump"):

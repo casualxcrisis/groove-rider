@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://ddut4brd07xxk"]
+
+[ext_resource type="Script" uid="uid://bf418kx3wiotp" path="res://assets/scripts/ui/game_over.gd" id="1_375dy"]
+[ext_resource type="Shader" uid="uid://dh4rpgigokwlj" path="res://assets/shaders/anothercrt.gdshader" id="2_w3vgd"]
+[ext_resource type="Texture2D" uid="uid://b3i27erk8h0b" path="res://assets/graphics/game-over.svg" id="3_375dy"]
+[ext_resource type="FontFile" uid="uid://dntve32wur27g" path="res://assets/fonts/WaterSplash-w1gWw.ttf" id="4_w3vgd"]
+[ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="5_b3xmm"]
+[ext_resource type="AudioStream" uid="uid://c1ghcuqv52b3o" path="res://assets/music/06 - dark story.wav" id="6_bsnl6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bsnl6"]
+shader = ExtResource("2_w3vgd")
+shader_parameter/curvature = 0.47600002261
+shader_parameter/scanline_strength = 0.35
+shader_parameter/scanline_count = 1080.330048940675
+shader_parameter/scanline_speed = 0.0
+shader_parameter/mask_strength = 0.3
+shader_parameter/mask_size = 3.0
+shader_parameter/chroma_offset = 1.0
+shader_parameter/vignette_strength = 0.6
+shader_parameter/brightness = 1.1
+shader_parameter/flicker = 0.02
+shader_parameter/noise_amount = 0.0630000029925
+shader_parameter/border_color = Color(0, 0, 0, 1)
+
+[node name="GameOver" type="Node2D" unique_id=859732874]
+script = ExtResource("1_375dy")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1980529254]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=990113503]
+material = SubResource("ShaderMaterial_bsnl6")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="TextureRect" parent="." unique_id=283323954]
+unique_name_in_owner = true
+offset_right = 1157.0
+offset_bottom = 730.0
+texture = ExtResource("3_375dy")
+expand_mode = 1
+
+[node name="GameOver" type="RichTextLabel" parent="." unique_id=1588063589]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 143.0
+offset_top = 186.0
+offset_right = 1033.0
+offset_bottom = 410.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0.81757873, 0, 0.31572643, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/normal_font = ExtResource("4_w3vgd")
+theme_override_font_sizes/normal_font_size = 149
+bbcode_enabled = true
+text = "[center][shake freq=1.0 sat=0.8 val=0.8 speed=1.0]GAME OVER[/shake][/center]"
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="HighScore" type="RichTextLabel" parent="." unique_id=309756688]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 143.0
+offset_top = 336.0
+offset_right = 1033.0
+offset_bottom = 560.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/default_color = Color(0.6391711, 0.3657429, 0.013997963, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/normal_font = ExtResource("5_b3xmm")
+theme_override_font_sizes/normal_font_size = 91
+bbcode_enabled = true
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=665890056]
+stream = ExtResource("6_bsnl6")
+autoplay = true

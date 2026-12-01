@@ -12,6 +12,7 @@
 [ext_resource type="Shader" uid="uid://dh4rpgigokwlj" path="res://assets/shaders/anothercrt.gdshader" id="9_gr6m2"]
 [ext_resource type="AudioStream" uid="uid://dmjei127rhsvr" path="res://assets/sounds/fire_out.wav" id="9_wvac4"]
 [ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="9_xhqn0"]
+[ext_resource type="AudioStream" uid="uid://0ex65kp6vsft" path="res://assets/music/00 - spit fire.wav" id="13_fn450"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_kps3k"]
 
@@ -142,5 +143,9 @@ unique_name_in_owner = true
 
 [node name="JumpMissSound" type="AudioStreamPlayer3D" parent="." unique_id=662445084]
 unique_name_in_owner = true
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=762348630]
+stream = ExtResource("13_fn450")
+autoplay = true
 
 [connection signal="body_entered" from="HurtPickupZone" to="PlayerVision/CanvasLayer/InGameUI/WaterLvlHUD/GameTimer" method="_on_hurt_pickup_zone_body_entered"]

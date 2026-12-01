@@ -11,7 +11,7 @@ class_name TerrainController3D
 var TerrainBlocks: Array = []
 ## The set of terrian blocks which are currently rendered to viewport
 var terrain_belt: Array[MeshInstance3D] = []
-@export var terrain_velocity: float = 1.0
+@export var terrain_velocity: float = 2.0
 ## The number of blocks to keep rendered to the viewport
 @export var num_terrain_blocks = 5
 ## Path to directory holding the terrain block scenes
