@@ -135,12 +135,14 @@ unique_name_in_owner = true
 stream = ExtResource("10_ifuus")
 volume_db = 35.482
 unit_size = 71.5
+bus = &"SFX"
 
 [node name="FireExtinguish" type="AudioStreamPlayer3D" parent="." unique_id=1790156982]
 unique_name_in_owner = true
 stream = ExtResource("11_2h7np")
 volume_db = 32.515
 unit_size = 47.12
+bus = &"SFX"
 
 [node name="SplashCollision" type="AudioStreamPlayer3D" parent="." unique_id=1022606621]
 unique_name_in_owner = true
@@ -149,6 +151,7 @@ unique_name_in_owner = true
 unique_name_in_owner = true
 stream = ExtResource("12_n4nw3")
 volume_db = 21.622
+bus = &"SFX"
 
 [node name="Music" type="AudioStreamPlayer3D" parent="." unique_id=762348630]
 stream = ExtResource("13_fn450")
@@ -160,5 +163,6 @@ unique_name_in_owner = true
 stream = ExtResource("15_2h7np")
 attenuation_model = 3
 volume_db = 80.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="HurtPickupZone" to="PlayerVision/CanvasLayer/InGameUI/WaterLvlHUD/GameTimer" method="_on_hurt_pickup_zone_body_entered"]
