@@ -43,7 +43,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_014gi")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0yd1l"]
-size = Vector3(1.7796936, 0.54992676, 0.6482849)
+size = Vector3(2.2483158, 0.28970337, 0.22267437)
 
 [node name="FalledTree2" type="StaticBody3D" unique_id=1207361581 groups=["jump_object"]]
 collision_layer = 2
@@ -54,5 +54,5 @@ transform = Transform3D(0.31, 0, 0, 0, 0.31, 0, 0, 0, 0.31, -0.079740345, 0, 0)
 mesh = SubResource("ArrayMesh_71uqq")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1692604230]
-transform = Transform3D(0.992366, 0, 0.12332823, 0, 1, 0, -0.12332823, 0, 0.992366, 1.056979, -0.06732178, -0.078790456)
+transform = Transform3D(0.992366, 0, 0.12332823, 0, 1, 0, -0.12332823, 0, 0.992366, 0.9175287, -0.0022934675, 0.06654714)
 shape = SubResource("BoxShape3D_0yd1l")

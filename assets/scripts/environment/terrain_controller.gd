@@ -11,7 +11,7 @@ class_name TerrainController3D
 var TerrainBlocks: Array = []
 ## The set of terrian blocks which are currently rendered to viewport
 var terrain_belt: Array[MeshInstance3D] = []
-@export var terrain_velocity: float = 2.0
+@export var terrain_velocity: float = 3.0
 ## The number of blocks to keep rendered to the viewport
 @export var num_terrain_blocks = 5
 ## Path to directory holding the terrain block scenes
@@ -65,9 +65,10 @@ func _load_terrain_scenes(target_path: String) -> void:
 
 
 func _on_speed_up_timer_timeout() -> void:
-	var tween = create_tween().bind_node(self)
-	var current_terrain_vel = terrain_velocity
-	tween.set_trans(Tween.TRANS_QUINT)
-	tween.set_ease(Tween.EASE_IN)
-	tween.tween_property(self, "terrain_velocity", (current_terrain_vel + 2.0), 4.0)
-	%SpeedUpTimer.start(30)
+	if terrain_velocity <= 10:
+		var tween = create_tween().bind_node(self)
+		var current_terrain_vel = terrain_velocity
+		tween.set_trans(Tween.TRANS_QUINT)
+		tween.set_ease(Tween.EASE_IN)
+		tween.tween_property(self, "terrain_velocity", (current_terrain_vel + 2.0), 4.0)
+		%SpeedUpTimer.start(15)

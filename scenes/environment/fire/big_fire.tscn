@@ -82,7 +82,7 @@ mesh = SubResource("QuadMesh_0yd1l")
 
 [node name="FireSound" type="AudioStreamPlayer3D" parent="." unique_id=476762293]
 stream = ExtResource("3_qxap0")
-volume_db = -17.944
+volume_db = -19.997
 autoplay = true
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1142436884]

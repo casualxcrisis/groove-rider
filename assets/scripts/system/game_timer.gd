@@ -9,9 +9,10 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	#print(%GameTimer.time_left)
 	if %GameTimer.time_left == 0.0:
-		get_tree().change_scene_to_file("res://levels/temp_game_over.tscn")
+		get_tree().change_scene_to_file("res://levels/game_over.tscn")
 
 func _jump_miss():
+	%JumpMissSound.play()
 	%JumpMiss.visible = true
 	await get_tree().create_timer(0.5).timeout
 	%JumpMiss.visible = false
@@ -37,7 +38,6 @@ func _on_hurt_pickup_zone_body_entered(body: Node3D) -> void:
 		body.queue_free()
 	elif body.is_in_group("death_obstacle"):
 		Global.high_score = Global.fire_score
-		
 		get_tree().call_deferred("change_scene_to_file", "res://levels/game_over.tscn")
 	elif body.is_in_group("jump_object"):
 		_jump_miss()

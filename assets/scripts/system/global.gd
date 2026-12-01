@@ -1,8 +1,8 @@
 extends Node
 
 ###Player###
-var fall_accel = 88
-var jump_force = 20   
+var fall_accel = 65
+var jump_force = 22   
 var steer_speed = -60
 
 ###Resources and Score###
