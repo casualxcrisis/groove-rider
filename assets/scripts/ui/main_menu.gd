@@ -82,8 +82,6 @@ func _process(delta: float) -> void:
 		timer_start.emit()
 		countdown_bool = false	
 	%CountdownNums.text = var_to_str(int(%StartCountdown.time_left))
-	print(%StartCountdown.wait_time)
-	print(%StartCountdown.time_left)
 
 
 func _on_start_countdown_timeout() -> void:
