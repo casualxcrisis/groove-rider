@@ -205,7 +205,7 @@ offset_bottom = 403.0
 theme_override_fonts/normal_font = ExtResource("5_pppj1")
 theme_override_font_sizes/normal_font_size = 27
 bbcode_enabled = true
-text = "[center]Replenish  your [pulse freq=1.0 ease=-2.0]WATER POWERS[/pulse]  with  [pulse freq=1.0 ease=-2.0]WATER  ORBS[/pulse].[/center]"
+text = "[center][rainbow]GOOD   LUCK[/rainbow][/center]"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=341268429]
 
@@ -225,3 +225,20 @@ autoplay = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1180884635]
 libraries/ = SubResource("AnimationLibrary_ofye2")
+
+[node name="CountdownNums" type="RichTextLabel" parent="." unique_id=1503234599]
+unique_name_in_owner = true
+visible = false
+offset_left = 488.0
+offset_top = 184.0
+offset_right = 782.0
+offset_bottom = 544.0
+theme_override_fonts/normal_font = ExtResource("5_pppj1")
+theme_override_font_sizes/normal_font_size = 288
+bbcode_enabled = true
+
+[node name="StartCountdown" type="Timer" parent="." unique_id=1899866955]
+unique_name_in_owner = true
+
+[connection signal="timer_start" from="." to="." method="_on_timer_start"]
+[connection signal="timeout" from="StartCountdown" to="." method="_on_start_countdown_timeout"]
