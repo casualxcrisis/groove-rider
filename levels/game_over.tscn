@@ -6,6 +6,7 @@
 [ext_resource type="FontFile" uid="uid://dntve32wur27g" path="res://assets/fonts/WaterSplash-w1gWw.ttf" id="4_w3vgd"]
 [ext_resource type="FontFile" uid="uid://qt4uq5qhij7o" path="res://assets/fonts/ARCADECLASSIC.TTF" id="5_b3xmm"]
 [ext_resource type="AudioStream" uid="uid://c1ghcuqv52b3o" path="res://assets/music/06 - dark story.wav" id="6_bsnl6"]
+[ext_resource type="AudioStream" uid="uid://xhnb4cv6i34w" path="res://assets/sounds/harsh_destruction.wav" id="7_aab2y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bsnl6"]
 shader = ExtResource("2_w3vgd")
@@ -96,3 +97,9 @@ visible_characters = 0
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=665890056]
 stream = ExtResource("6_bsnl6")
 autoplay = true
+
+[node name="Death" type="AudioStreamPlayer2D" parent="." unique_id=1557601987]
+unique_name_in_owner = true
+stream = ExtResource("7_aab2y")
+volume_db = 0.88
+bus = &"SFX"

@@ -168,7 +168,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.481613, 4.631529, -23.362
 transform = Transform3D(2.105, 0, 0, 0, 2.105, 0, 0, 0, 2.105, -20.082966, 6.079764, -13.8086815)
 
 [node name="DecoPiceaB3" parent="Decoration" unique_id=2022554416 instance=ExtResource("11_0de6e")]
-transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -19.488855, 3.063366, -22.067387)
+transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -19.488855, 2.2181182, -22.067387)
 
 [node name="DecoPiceaB4" parent="Decoration" unique_id=1470636843 instance=ExtResource("11_0de6e")]
 transform = Transform3D(1.65, 0, 0, 0, 1.65, 0, 0, 0, 1.65, -14.538068, 2.1004443, 7.3518276)
@@ -371,10 +371,10 @@ transform = Transform3D(0.865, 0, 0, 0, 0.865, 0, 0, 0, 0.865, 3.0404391, 0.5471
 transform = Transform3D(0.72, 0, 0, 0, 0.72, 0, 0, 0, 0.72, -1.6233737, 0.54713875, 13.486803)
 
 [node name="DecoPiceaB12" parent="Obstacles" unique_id=2134212984 instance=ExtResource("11_0de6e")]
-transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -3.9480076, 3.063366, -23.984882)
+transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -3.9480076, 0.89395, -23.984882)
 
 [node name="DecoPiceaB13" parent="Obstacles" unique_id=639945107 instance=ExtResource("11_0de6e")]
-transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -13.663951, 3.063366, -23.203083)
+transform = Transform3D(2.045, 0, 0, 0, 2.045, 0, 0, 0, 2.045, -13.663951, 0.74847746, -23.203083)
 
 [node name="Score" type="Node3D" parent="." unique_id=1419620772]
 

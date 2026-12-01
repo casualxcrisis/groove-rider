@@ -144,9 +144,6 @@ volume_db = 32.515
 unit_size = 47.12
 bus = &"SFX"
 
-[node name="SplashCollision" type="AudioStreamPlayer3D" parent="." unique_id=1022606621]
-unique_name_in_owner = true
-
 [node name="JumpMissSound" type="AudioStreamPlayer3D" parent="." unique_id=662445084]
 unique_name_in_owner = true
 stream = ExtResource("12_n4nw3")
